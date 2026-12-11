@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "title": "Black Web",
+  "description": "FPS tático single-player no navegador: avance pelo corredor, elimine os alvos e alcance a extração.",
+  "defaultCaptions": {
+    "x": "Black Web — FPS tático single-player direto no navegador.",
+    "facebook": "Black Web: uma missão FPS tática, leve e jogável no navegador.",
+    "reddit": "Black Web é uma recriação web single-player otimizada, com movimentação FPS, tiro, recarga e extração.",
+    "discord": "Jogue Black Web no navegador: elimine os alvos e alcance a extração."
+  },
+  "assets": {
+    "favicon": "assets/share/favicon.png"
+  }
+}

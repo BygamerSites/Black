@@ -51,6 +51,7 @@ async function boot(): Promise<void> {
 
   const ui = new Ui(i18n, save, audio, input, {
     play: () => startRun(!save.data.tutorialDone),
+    pause,
     restart: () => startRun(false),
     resume,
     quit: () => {
@@ -110,9 +111,11 @@ async function boot(): Promise<void> {
     beforeFrame: frameSeconds => input.update(frameSeconds),
     step: dt => g.step(dt),
     render: (alpha, frameSeconds) => {
-      if (input.consume('pause') && performance.now() - lockLostAt > 300) {
+      const pausePressed = input.consume('pause')
+      const screenBeforeInput = ui.screen
+      if (pausePressed && performance.now() - lockLostAt > 300) {
         if (g.mode === 'playing') pause()
-        else if (g.mode === 'paused' && ui.screen === 'pause') resume()
+        else if (g.mode === 'paused' && screenBeforeInput === 'pause') resume()
       }
       ui.frame(frameSeconds)
       loop.paused = g.mode === 'paused'

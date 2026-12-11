@@ -1,6 +1,30 @@
 {
   "version": 2,
-  "groups": {},
+  "groups": {
+    "models": {
+      "name": "Models",
+      "order": 10
+    },
+    "share": {
+      "name": "Share",
+      "order": 20
+    }
+  },
   "bundles": {},
-  "assets": {}
+  "assets": {
+    "assets/models/tactical_barricade.glb": {
+      "path": "/manus-storage/public/game/sha256/19279d9cc7eecc060d712ab1a1e233c4d9d74b140f2323f09bc5a449a59d9ce8.glb",
+      "sha256": "sha256:19279d9cc7eecc060d712ab1a1e233c4d9d74b140f2323f09bc5a449a59d9ce8",
+      "size": 991644,
+      "assetType": "model",
+      "groupId": "models"
+    },
+    "assets/share/favicon.png": {
+      "path": "/manus-storage/public/game/sha256/5d2cb02855511144f633334a58cf446d46e82fef602e8b0917af9afaf66ea346.png",
+      "sha256": "sha256:5d2cb02855511144f633334a58cf446d46e82fef602e8b0917af9afaf66ea346",
+      "size": 1323,
+      "assetType": "image",
+      "groupId": "share"
+    }
+  }
 }
